@@ -1,16 +1,50 @@
-## Hi there 👋
+<h1 align="center">Jonathan Ramos</h1>
+<h3 align="center">Cybersecurity • Infrastructure • Secure-by-Design Engineering</h3>
 
-<!--
-**Connxcting/Connxcting** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://sites.google.com/view/jonathanrubenramos-eportfolio"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/jonathan-ramos-jrr1993/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.youtube.com/c/keepitsimplesoldier"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://github.com/Connxcting"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Profile
+
+Cybersecurity analyst in training with hands-on experience building and securing real infrastructure: a Raspberry Pi 5 homelab running network-wide DNS filtering, a reproducible Linux development environment, and documented projects built with secure-by-design habits. Currently completing the IBM Cybersecurity Analyst certificate. Every project below ships with a README detailed enough to clone, run, and verify independently.
+
+---
+
+### Technical Focus
+
+| Domain | Competencies |
+|---|---|
+| **Network Security** | DNS filtering (Pi-hole), network-wide policy enforcement, LAN service hosting, static IP/DNS configuration |
+| **Systems & Hardware** | Raspberry Pi 5, NVMe storage, Linux administration, WSL2/Ubuntu |
+| **Secure Development** | Python, input validation, dependency pinning, least-privilege configuration, reproducible environments |
+| **Documentation** | Reproducible setup guides, pinned dependencies, verification steps in every README |
+
+---
+
+### Featured Projects
+
+- **[my-new-project](https://github.com/Connxcting/my-new-project)** — *In development.*
+
+> If `my-new-project` is empty or private, delete this line too. Better no featured projects than a dead link.
+
+---
+
+### Certifications
+
+- 🔄 **IBM Cybersecurity Analyst** — *in progress*
+- *(Completed certifications: add name, issuer, date, and verification link)*
+
+---
+
+### Contact
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/jonathan-ramos-jrr1993/)
+- 🌐 [ePortfolio](https://sites.google.com/view/jonathanrubenramos-eportfolio)
+- 📺 [YouTube — Keep It Simple Soldier](https://www.youtube.com/c/keepitsimplesoldier)
+- 📁 [All repositories](https://github.com/Connxcting)
