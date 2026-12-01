@@ -31,14 +31,14 @@ Cybersecurity analyst in training with hands-on experience building and securing
 
 - **[my-new-project](https://github.com/Connxcting/my-new-project)** — *In development.*
 
-> If `my-new-project` is empty or private, delete this line too. Better no featured projects than a dead link.
+
 
 ---
 
 ### Certifications
 
 - 🔄 **IBM Cybersecurity Analyst** — *in progress*
-- *(Completed certifications: add name, issuer, date, and verification link)*
+
 
 ---
 
