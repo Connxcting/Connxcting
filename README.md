@@ -20,8 +20,8 @@ Cybersecurity analyst in training with hands-on experience building and securing
 
 | Domain | Competencies |
 |---|---|
-| **Network Security** | DNS filtering (Pi-hole), network-wide policy enforcement, LAN service hosting, static IP/DNS configuration |
-| **Systems & Hardware** | Raspberry Pi 5, NVMe storage, Linux administration, WSL2/Ubuntu |
+| **Network Security** | DNS filtering (Pi-hole), network-wide policy enforcement, Tailscale remote access with no open router ports, port-exposure testing, static IP/DNS configuration |
+| **Systems & Hardware** | Raspberry Pi 5, NVMe storage, Linux administration, Docker Compose, self-hosted Vaultwarden, automated backups (cron, SQLite), WSL2/Ubuntu |
 | **Secure Development** | Python, input validation, dependency pinning, least-privilege configuration, reproducible environments |
 | **Documentation** | Reproducible setup guides, pinned dependencies, verification steps in every README |
 
@@ -29,6 +29,7 @@ Cybersecurity analyst in training with hands-on experience building and securing
 
 ### Featured Projects
 
+- **[pi-hole-homelab](https://github.com/Connxcting/pi-hole-homelab)**: Raspberry Pi 5 running Pi-hole v6 for about 20 devices, Ethernet-only, Quad9 upstream, ad-blocking away from home over Tailscale, with an open-resolver check before exposing it to the tailnet.
 - **[my-new-project](https://github.com/Connxcting/my-new-project)** — *In development.*
 
 
