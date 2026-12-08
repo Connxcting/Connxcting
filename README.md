@@ -21,7 +21,7 @@ Cybersecurity analyst in training with hands-on experience building and securing
 | Domain | Competencies |
 |---|---|
 | **Network Security** | DNS filtering (Pi-hole), network-wide policy enforcement, Tailscale remote access with no open router ports, port-exposure testing, static IP/DNS configuration |
-| **Systems & Hardware** | Raspberry Pi 5, NVMe storage, Linux administration, Docker Compose (10-service stack), self-hosted Vaultwarden, uptime monitoring (Uptime Kuma), automated backups (cron, SQLite, rsync), WSL2/Ubuntu |
+| **Systems & Hardware** | Raspberry Pi 5, NVMe storage, Linux administration, Docker Compose (15-service stack), Home Assistant with local speech-to-text and text-to-speech, self-hosted Vaultwarden, uptime monitoring (Uptime Kuma), automated backups (cron, SQLite, rsync), WSL2/Ubuntu |
 | **Secure Development** | Python, input validation, dependency pinning, least-privilege configuration, container hardening (localhost-only ports, secrets in `.env`, no Docker socket mounts), reproducible environments |
 | **Documentation** | Reproducible setup guides, pinned dependencies, verification steps in every README |
 
@@ -30,7 +30,8 @@ Cybersecurity analyst in training with hands-on experience building and securing
 ### Featured Projects
 
 - **[pi-hole-homelab](https://github.com/Connxcting/pi-hole-homelab)**: Raspberry Pi 5 running Pi-hole v6 for about 20 devices, Ethernet-only, Quad9 upstream, ad-blocking away from home over Tailscale, with an open-resolver check before exposing it to the tailnet.
-- **[pi-selfhosted-stack](https://github.com/Connxcting/pi-selfhosted-stack)**: 10 Docker services on the same Pi (Vaultwarden, Uptime Kuma, Actual Budget, Forgejo and more), each bound to localhost and reachable only over Tailscale HTTPS. Nightly backups stop the apps for a clean copy, and the README logs every failure and its fix.
+- **[pi-selfhosted-stack](https://github.com/Connxcting/pi-selfhosted-stack)**: 15 Docker services on the same Pi (Vaultwarden, Uptime Kuma, Actual Budget, Forgejo, Home Assistant and more), each bound to localhost and reachable only over Tailscale HTTPS. Nightly backups stop the apps for a clean copy, and the README logs every failure and its fix.
+- **[echo-show-roberto-ai](https://github.com/Connxcting/echo-show-roberto-ai)**: An old Echo Show 8 unlocked and moved from Fire OS to TECHO5 Linux, now a Home Assistant voice assistant. Wake word on the device, Whisper and Piper on the Pi, and a Hermes Agent brain served on localhost only. A dry run checked the firmware and screen before anything was written, and every partition was backed up first.
 
 
 
