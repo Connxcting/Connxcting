@@ -32,6 +32,7 @@ Cybersecurity analyst in training with hands-on experience building and securing
 - **[pi-hole-homelab](https://github.com/Connxcting/pi-hole-homelab)**: Raspberry Pi 5 running Pi-hole v6 for about 20 devices, Ethernet-only, Quad9 upstream, ad-blocking away from home over Tailscale, with an open-resolver check before exposing it to the tailnet.
 - **[pi-selfhosted-stack](https://github.com/Connxcting/pi-selfhosted-stack)**: 15 Docker services on the same Pi (Vaultwarden, Uptime Kuma, Actual Budget, Forgejo, Home Assistant and more), each bound to localhost and reachable only over Tailscale HTTPS. Nightly backups stop the apps for a clean copy, and the README logs every failure and its fix.
 - **[echo-show-roberto-ai](https://github.com/Connxcting/echo-show-roberto-ai)**: An old Echo Show 8 unlocked and moved from Fire OS to TECHO5 Linux, now a Home Assistant voice assistant. Wake word on the device, Whisper and Piper on the Pi, and a Hermes Agent brain served on localhost only. A dry run checked the firmware and screen before anything was written, and every partition was backed up first.
+- **[obsidian-ops-board](https://github.com/Connxcting/obsidian-ops-board)**: A Python script that turns Obsidian notes into a dashboard note, with tiles for job applications, deadlines, study days and store sales. All paths are in a config file, a source it can't read shows "not checked" rather than a zero, and the tests pass on Linux and native Windows. Ships with demo data and was published from a scrubbed copy with fresh history.
 
 
 
