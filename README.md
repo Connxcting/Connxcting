@@ -38,6 +38,14 @@ Cybersecurity analyst in training with hands-on experience building and securing
 
 ---
 
+### Education
+
+- 🎓 **B.S. Information Technology**, Programming Full Stack/Python concentration, American Military University (*in progress, expected 2028*)
+  - Relevant coursework: Networking Concepts, Introduction to Python, Securing Databases, Database Concepts, Web Development Fundamentals, Introduction to Computer Science
+- 🎓 **A.A. Accounting**, American Military University (2024)
+
+---
+
 ### Certifications
 
 - ✅ **Google IT Support Professional Certificate** (2024)
