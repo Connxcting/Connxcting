@@ -12,7 +12,7 @@
 
 ### Profile
 
-Cybersecurity analyst in training with hands-on experience building and securing real infrastructure: a Raspberry Pi 5 homelab running network-wide DNS filtering, a reproducible Linux development environment, and documented projects built with secure-by-design habits. Currently completing the IBM Cybersecurity Analyst certificate. Every project below ships with a README detailed enough to clone, run, and verify independently.
+Cybersecurity analyst in training with hands-on experience building and securing real infrastructure: a Raspberry Pi 5 homelab running network-wide DNS filtering, a reproducible Linux development environment, and documented projects built with secure-by-design habits. Currently studying for CompTIA A+. Every project below ships with a README detailed enough to clone, run, and verify independently.
 
 ---
 
@@ -40,8 +40,18 @@ Cybersecurity analyst in training with hands-on experience building and securing
 
 ### Certifications
 
-- 🔄 **IBM Cybersecurity Analyst** — *in progress*
+- ✅ **Google IT Support Professional Certificate** (2024)
+- ✅ **Google Cybersecurity Professional Certificate** (2024)
+- 🔄 **CompTIA A+**: *in progress*
 
+Course badges: [AI Fluency: Framework and Foundations](https://academy.claude.com/verify/b0677bf7038a994c730f67cfe62cc153) and [Claude 101](https://academy.claude.com/verify/d96a03f61b3aca546f8e9a48b8c85426) (Anthropic, 2026)
+
+
+---
+
+### Off the clock
+
+🎮 OG gamertag **Connecting** on Xbox and Discord since back in the day. GitHub's version was taken, hence the x in Connxcting.
 
 ---
 
